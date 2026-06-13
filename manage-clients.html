@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Manage Clients - Astrologer CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Manage Clients</h1>
+  <p>View, search, update, and delete client records</p>
+</header>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="add-client.html">Add Client</a>
+  <a href="manage-clients.html">Manage Clients</a>
+</nav>
+
+<main>
+  <section class="box">
+    <h2>Client Records</h2>
+
+    <input type="text" id="searchInput" placeholder="Search by name or phone">
+
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Phone</th>
+          <th>Service</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="clientTable">
+      </tbody>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <p>Astrologer CRM Assignment Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Client - Astrologer CRM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Add New Client</h1>
+  <p>Enter client consultation details</p>
+</header>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="add-client.html">Add Client</a>
+  <a href="manage-clients.html">Manage Clients</a>
+</nav>
+
+<main>
+  <section class="box">
+    <h2>Client Form</h2>
+
+    <form id="clientForm">
+      <label>Client Name</label>
+      <input type="text" id="name" required>
+
+      <label>Phone Number</label>
+      <input type="text" id="phone" required>
+
+      <label>Email</label>
+      <input type="email" id="email">
+
+      <label>Date of Birth</label>
+      <input type="date" id="dob" required>
+
+      <label>Consultation Service</label>
+      <select id="service">
+        <option value="Birth Chart Reading">Birth Chart Reading</option>
+        <option value="Career Consultation">Career Consultation</option>
+        <option value="Marriage Consultation">Marriage Consultation</option>
+        <option value="Gemstone Suggestion">Gemstone Suggestion</option>
+      </select>
+
+      <label>Consultation Status</label>
+      <select id="status">
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+
+      <label>Notes</label>
+      <textarea id="notes" rows="4" placeholder="Enter short notes"></textarea>
+
+      <button type="submit">Save Client</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>Astrologer CRM Assignment Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
